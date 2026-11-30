@@ -31,7 +31,7 @@ runs.
 
 The following codes were assessed:
 * BAM[^cosma8-only]
-* [ExaGRyPE](https://hpcsoftware.pages.gitlab.lrz.de/Peano/dc/d1a/applications_exahype2_ExaGRyPE.html)[^no-scaling]
+* [ExaGRyPE](http://www.peano-framework.org/db/db7/page_exagrype.html)[^no-scaling]
 * [Einstein Toolkit](https://einsteintoolkit.org/)
   * Carpet[^cosma8-only]
   * CarpetX[^tursa-only]
