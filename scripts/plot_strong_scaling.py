@@ -229,7 +229,7 @@ CODE_CONFIGS: Dict[str, Dict[str, object]] = {
             "COSMA8": {
                 "x_label": "Number of COSMA8 cores",
                 "resources_per_node": 128,
-                "evolution_time": 0.4,
+                "evolution_time": 0.8,
                 "collector": lambda: collect_pattern_times(
                     REPO_ROOT / "codes" / "ETK" / "COSMA8" / "submit",
                     [32, 64, 128, 256, 512, 1024],
